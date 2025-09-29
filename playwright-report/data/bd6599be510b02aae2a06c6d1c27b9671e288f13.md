@@ -1,0 +1,155 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - heading "Otorisasi Checker" [level=1] [ref=e8]
+        - img [ref=e10]
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - img [ref=e16]
+          - generic [ref=e19]:
+            - generic [ref=e20]: kamboja tujuh all role
+            - generic [ref=e21]: Maker, Checker, Releaser
+        - generic [ref=e22]: "Terakhir Masuk : 27/09/2025 | 15:45:35"
+      - generic [ref=e23]:
+        - separator [ref=e25]
+        - generic [ref=e28] [cursor=pointer]:
+          - img [ref=e30] [cursor=pointer]
+          - generic [ref=e33] [cursor=pointer]: Beranda
+        - generic [ref=e35] [cursor=pointer]:
+          - generic [ref=e36] [cursor=pointer]:
+            - img [ref=e38] [cursor=pointer]
+            - generic [ref=e41] [cursor=pointer]: Akun Saya
+          - img [ref=e42] [cursor=pointer]
+        - generic [ref=e44]:
+          - generic [ref=e45] [cursor=pointer]:
+            - generic [ref=e46] [cursor=pointer]:
+              - img [ref=e48] [cursor=pointer]
+              - generic [ref=e51] [cursor=pointer]: Transfer
+            - img [ref=e52] [cursor=pointer]
+          - generic [ref=e55] [cursor=pointer]:
+            - generic [ref=e57] [cursor=pointer]: Antar Rekening
+            - generic [ref=e59] [cursor=pointer]: Antar Bank
+            - generic [ref=e61] [cursor=pointer]: Virtual Account
+            - generic [ref=e63] [cursor=pointer]: Daftar Penerima Transfer
+        - generic [ref=e65] [cursor=pointer]:
+          - generic [ref=e66] [cursor=pointer]:
+            - img [ref=e68] [cursor=pointer]
+            - generic [ref=e71] [cursor=pointer]: Liquidity Management
+          - img [ref=e72] [cursor=pointer]
+        - generic [ref=e75] [cursor=pointer]:
+          - generic [ref=e76] [cursor=pointer]:
+            - img [ref=e78] [cursor=pointer]
+            - generic [ref=e81] [cursor=pointer]: Pembayaran
+          - img [ref=e82] [cursor=pointer]
+        - generic [ref=e85] [cursor=pointer]:
+          - generic [ref=e86] [cursor=pointer]:
+            - img [ref=e88] [cursor=pointer]
+            - generic [ref=e91] [cursor=pointer]: Pembelian
+          - img [ref=e92] [cursor=pointer]
+        - generic [ref=e95] [cursor=pointer]:
+          - generic [ref=e96] [cursor=pointer]:
+            - img [ref=e98] [cursor=pointer]
+            - generic [ref=e101] [cursor=pointer]: Penggajian
+          - img [ref=e102] [cursor=pointer]
+        - generic [ref=e106] [cursor=pointer]:
+          - img [ref=e108] [cursor=pointer]
+          - generic [ref=e111] [cursor=pointer]: Status Transaksi Terjadwal
+        - generic [ref=e112]:
+          - generic [ref=e113] [cursor=pointer]:
+            - generic [ref=e114] [cursor=pointer]:
+              - img [ref=e116] [cursor=pointer]
+              - generic [ref=e120] [cursor=pointer]: Otorisasi
+            - img [ref=e121] [cursor=pointer]
+          - generic [ref=e124] [cursor=pointer]:
+            - generic [ref=e126] [cursor=pointer]: Otorisasi Checker
+            - generic [ref=e128] [cursor=pointer]: Otorisasi Releaser
+        - generic [ref=e131] [cursor=pointer]:
+          - img [ref=e133] [cursor=pointer]
+          - generic [ref=e136] [cursor=pointer]: Status Otorisasi
+        - separator [ref=e138]
+        - generic [ref=e141] [cursor=pointer]:
+          - img [ref=e143] [cursor=pointer]
+          - generic [ref=e146] [cursor=pointer]: Kotak Pesan
+        - generic [ref=e149] [cursor=pointer]:
+          - img [ref=e151] [cursor=pointer]
+          - generic [ref=e154] [cursor=pointer]: Daftar Favorit
+        - generic [ref=e157] [cursor=pointer]:
+          - img [ref=e159] [cursor=pointer]
+          - generic [ref=e162] [cursor=pointer]: Informasi Kurs
+        - generic [ref=e165] [cursor=pointer]:
+          - img [ref=e167] [cursor=pointer]
+          - generic [ref=e171] [cursor=pointer]:
+            - text: Notifikasi
+            - generic [ref=e172] [cursor=pointer]: "2"
+        - generic [ref=e175] [cursor=pointer]:
+          - img [ref=e177] [cursor=pointer]
+          - generic [ref=e181] [cursor=pointer]: Pengaturan
+        - generic [ref=e184] [cursor=pointer]:
+          - img [ref=e186] [cursor=pointer]
+          - generic [ref=e189] [cursor=pointer]: Keluar
+      - img "left" [ref=e191] [cursor=pointer]:
+        - img [ref=e192] [cursor=pointer]
+    - generic [ref=e194]:
+      - main [ref=e195]:
+        - generic [ref=e197]:
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - generic [ref=e200]: "Tampilkan :"
+              - generic [ref=e203]:
+                - textbox "Awal Tanggal" [ref=e204]: 21/09/2025
+                - generic:
+                  - img
+              - generic [ref=e207]:
+                - textbox "Akhir Tanggal" [ref=e208]: 27/09/2025
+                - generic:
+                  - img
+            - generic [ref=e211] [cursor=pointer]:
+              - generic [ref=e212] [cursor=pointer]: Transfer
+              - generic [ref=e213]: Virtual Account
+              - generic [ref=e214] [cursor=pointer]: Pembelian
+              - generic [ref=e215] [cursor=pointer]: Pembayaran
+          - button "Terapkan" [ref=e217] [cursor=pointer]
+        - generic [ref=e218]:
+          - generic [ref=e222]: Terpilih 0 Rekening
+          - table [ref=e231]:
+            - rowgroup [ref=e242]:
+              - row "Select all Tanggal & Waktu No. Referensi Rekening Sumber Dana Nomor Virtual Account Total Transaksi Data Maker Jadwal Transaksi" [ref=e243]:
+                - columnheader "Select all" [ref=e244]:
+                  - generic [ref=e246]:
+                    - generic:
+                      - checkbox "Select all" [disabled]
+                - columnheader "Tanggal & Waktu" [ref=e247]
+                - columnheader "No. Referensi" [ref=e248]
+                - columnheader "Rekening Sumber Dana" [ref=e249]
+                - columnheader "Nomor Virtual Account" [ref=e250]
+                - columnheader "Total Transaksi" [ref=e251]
+                - columnheader "Data Maker" [ref=e252]
+                - columnheader "Jadwal Transaksi" [ref=e253]
+                - cell [ref=e254]
+            - rowgroup [ref=e255]:
+              - generic [ref=e257]:
+                - generic:
+                  - checkbox [disabled]
+              - row "empty state Anda Belum Punya Transaksi Lakukan transaksi untuk melakukan aktivitas otorisasi" [ref=e258]:
+                - cell "empty state Anda Belum Punya Transaksi Lakukan transaksi untuk melakukan aktivitas otorisasi" [ref=e259]:
+                  - generic [ref=e262]:
+                    - img "empty state" [ref=e264]
+                    - generic [ref=e265]: Anda Belum Punya Transaksi
+                    - generic [ref=e266]: Lakukan transaksi untuk melakukan aktivitas otorisasi
+      - contentinfo [ref=e267]:
+        - generic [ref=e271]: PT Bank Victoria International Tbk berizin dan diawasi oleh Otoritas Jasa Keuangan dan Bank Indonesia serta merupakan peserta penjaminan Lembaga Penjamin Simpanan
+  - generic [ref=e272]:
+    - dialog:
+      - generic [ref=e273]:
+        - generic [ref=e275]:
+          - img [ref=e276]
+          - generic [ref=e277]:
+            - generic [ref=e278]: "0024"
+            - generic [ref=e279]: Riwayat transaksi anda tidak ditemukan
+        - button "OK" [ref=e282] [cursor=pointer]
+```
