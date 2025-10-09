@@ -1,19 +1,36 @@
 {
-  "name": "playwright",
+  "name": "playwright-btn",
   "version": "1.0.0",
+  "description": "",
   "main": "index.js",
   "directories": {
     "test": "tests"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test:sit": "TEST_ENV=sit playwright test",
+    "test:uat": "TEST_ENV=uat playwright test",
+    "test:prod": "ENV=prod node scripts/run-corporate.js",
+    "test:clear": "playwright test tests/corporate/helpers/clear.spec.ts",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "corporate:addfeature": "node scripts/make-feature-corporate.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "devDependencies": {
     "@playwright/test": "^1.55.1",
-    "@types/node": "^24.5.2"
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^24.5.2",
+    "@types/pdfkit": "^0.17.3",
+    "@types/pngjs": "^6.0.5",
+    "dotenv": "^17.2.2"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "jsqr": "^1.4.0",
+    "pdfkit": "^0.17.2",
+    "pngjs": "^7.0.0"
   }
 }

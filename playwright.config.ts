@@ -1,5 +1,20 @@
-import { defineConfig, devices } from '@playwright/test';
+import { defineConfig, devices } from "@playwright/test";
+import dotenv from "dotenv";
 
+// Custom type extensions
+declare module '@playwright/test' {
+  interface PlaywrightTestOptions {
+    baseURLPortal?: string;
+  }
+}
+
+
+
+const ENV = process.env.TEST_ENV || 'sit';
+dotenv.config({ path: `.env.${ENV}` });
+
+// Load correct .env file
+console.log(`✅ Loaded ENV: ${ENV}`);
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -14,26 +29,30 @@ import { defineConfig, devices } from '@playwright/test';
 export default defineConfig({
   testDir: './tests',
   /* Run tests in files in parallel */
-  fullyParallel: true,
+  fullyParallel: false,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
-  retries: process.env.CI ? 2 : 0,
+  retries: process.env.CI ? 1 : 0,
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
- use: {
-  baseURL: 'https://ibb-uat.victoriabank.co.id',
-    headless: true, // run in headless mode
-    trace: 'on', // record trace only on first retry
-    screenshot: 'on', // optional: save screenshot on failure
-    video: 'on', // optional: keep video on failure
-    launchOptions: {
-      slowMo: 2000, // Jeda 2000 milidetik (2 detik) sebelum setiap aksi
-    },
+  use: {
+    /* Base URL to use in actions like `await page.goto('/')`. */
+    baseURL: process.env.BASE_URL,
+    // base URL for portal
+    baseURLPortal: process.env.BASE_URL_PORTAL,
+    // test in console?
+    headless: false,
 
+    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
+    trace: 'on-first-retry',
+    storageState: 'storageState.json',
+    video: process.env.VIDEO_SAVE === 'true' ? 'on' : 'off',
+    viewport: { width: 1280, height: 720 },
+    screenshot: process.env.SCREENSHOT|| 'off', // 'on' | 'off' | 'only-on-failure'
   },
 
   /* Configure projects for major browsers */
